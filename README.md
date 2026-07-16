@@ -228,7 +228,7 @@ Funcionalidades que ficarão para futuras versões.
 
 # 👨‍👩‍👦 Equipe
 
-| Integrante |
+| Integrantes |
 |-------------|
 | Murilo Passos |
 | Ricardo Linhares |
